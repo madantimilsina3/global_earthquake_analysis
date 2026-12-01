@@ -1,0 +1,192 @@
+latitude,longitude,depth,mag,mag_type,nst,gap,id,place,status,date_time
+37.1958,96.6398,10.0,5.9,mb,99,36.0,us6000ucly,"238 km SW of Yanglong, China",reviewed,2026-11-21 10:45:33.230000+00:00
+34.0109,140.2109,10.0,5.2,mb,37,117.0,us6000ucky,"112 km SSE of Tateyama, Japan",reviewed,2026-11-21 10:09:05.474000+00:00
+-7.7324,127.5407,132.055,6.8,mww,106,21.0,us6000ucij,"105 km NE of Lospalos, Timor Leste",reviewed,2026-11-21 09:42:09.120000+00:00
+-10.913,-76.0308,110.928,5.0,mb,42,87.0,us6000uchd,"0 km NE of Carhuamayo, Peru",reviewed,2026-11-21 05:12:04.898000+00:00
+-10.8548,-75.9779,107.991,6.7,mww,74,65.0,us6000ucfm,"9 km NE of Carhuamayo, Peru",reviewed,2026-11-21 00:09:19.667000+00:00
+-14.835,167.29,94.53,5.1,mb,70,77.0,us6000ucd6,"32 km NE of Port-Olry, Vanuatu",reviewed,2026-11-20 17:53:15.442000+00:00
+5.4441,125.2986,73.392,5.1,mb,61,73.0,us6000uc96,"15 km SSW of Balangonan, Philippines",reviewed,2026-11-20 13:09:04.057000+00:00
+-24.7463,171.4327,10.0,5.0,mww,35,133.0,us6000uc8g,southeast of the Loyalty Islands,reviewed,2026-11-20 10:30:01.069000+00:00
+9.7949,57.7485,10.0,5.4,mww,44,111.0,us6000uc82,Carlsberg Ridge,reviewed,2026-11-20 08:44:11.644000+00:00
+-24.6996,171.2326,10.0,5.6,mww,103,27.0,us6000uc4v,southeast of the Loyalty Islands,reviewed,2026-11-20 00:49:14.102000+00:00
+-55.0035,-33.5069,10.0,5.3,mb,64,63.0,us6000uc2q,South Georgia Island region,reviewed,2026-11-19 20:07:49.383000+00:00
+-9.1894,-109.9127,10.0,5.0,mb,82,165.0,us6000uc2t,central East Pacific Rise,reviewed,2026-11-19 20:07:09.754000+00:00
+-31.8465,-72.1843,10.0,5.1,mww,49,95.0,us6000uc1x,"99 km WSW of Illapel, Chile",reviewed,2026-11-19 18:09:46.530000+00:00
+-4.2965,151.8945,194.803,5.0,mb,57,48.0,us6000ubz1,"31 km WSW of Rabaul, Papua New Guinea",reviewed,2026-11-19 10:53:07.767000+00:00
+0.5027,96.6318,10.0,5.2,mww,105,39.0,us6000ubxb,"130 km W of Teluk Dalam, Indonesia",reviewed,2026-11-19 01:34:48.394000+00:00
+51.3379,172.8596,10.0,5.2,mww,105,93.0,us6000ubw3,"169 km S of Attu Station, Alaska",reviewed,2026-11-18 21:28:47.088000+00:00
+-57.9547,-146.5262,10.0,5.2,mb,54,62.0,us6000uc01,Pacific-Antarctic Ridge,reviewed,2026-11-18 19:21:15.136000+00:00
+-57.5192,-146.8744,10.0,6.0,mww,144,31.0,us7000tz37,Pacific-Antarctic Ridge,reviewed,2026-11-18 19:14:23.203000+00:00
+32.2798,130.4667,10.0,5.3,mww,157,74.0,us7000tz1n,"4 km N of Tsunagi, Japan",reviewed,2026-11-18 17:22:23.428000+00:00
+12.0918,143.9927,10.0,5.3,mb,111,55.0,us7000tz1a,"149 km SSW of Merizo Village, Guam",reviewed,2026-11-18 16:06:51.220000+00:00
+38.7192,137.8725,10.0,5.2,mb,121,96.0,us7000tyyw,"86 km NW of Ryōtsu-minato, Japan",reviewed,2026-11-18 09:37:00.617000+00:00
+-15.1438,-75.9238,21.895,5.9,mww,82,131.0,us7000tyy8,"85 km WNW of San Juan, Peru",reviewed,2026-11-18 06:07:42.780000+00:00
+0.4346,-103.0838,10.0,5.2,mb,53,197.0,us7000tyxz,Galapagos Triple Junction region,reviewed,2026-11-18 05:25:43.280000+00:00
+-8.2501,120.5285,10.0,5.8,mww,80,50.0,us7000tyxi,"40 km N of Ruteng, Indonesia",reviewed,2026-11-18 04:41:32.015000+00:00
+-8.151,120.6489,10.0,5.2,mb,40,87.0,us7000tyxc,"54 km NNE of Ruteng, Indonesia",reviewed,2026-11-18 04:21:35.658000+00:00
+-5.7009,146.5479,52.291,5.8,mww,65,29.0,us7000tyx2,"99 km ESE of Madang, Papua New Guinea",reviewed,2026-11-18 03:42:34.269000+00:00
+12.1387,143.8866,10.0,5.8,mww,92,38.0,us7000tywi,"150 km SW of Merizo Village, Guam",reviewed,2026-11-18 02:22:56.671000+00:00
+45.6816,26.4521,132.362,5.3,mww,96,39.0,us7000tyw8,"17 km ESE of Comandău, Romania",reviewed,2026-11-18 00:48:56.305000+00:00
+39.1912,71.5875,10.0,5.3,mb,45,99.0,us7000tyw6,"7 km SE of Karakenja, Tajikistan",reviewed,2026-11-18 00:46:31.418000+00:00
+-32.3057,179.8423,337.077,5.2,mww,118,54.0,us7000tysq,south of the Kermadec Islands,reviewed,2026-11-17 14:20:36.814000+00:00
+-11.5293,162.5497,10.0,5.0,mb,35,37.0,us7000tyq5,"137 km SSE of Kirakira, Solomon Islands",reviewed,2026-11-17 02:00:17.654000+00:00
+-6.0208,131.4593,68.0,6.6,mww,133,21.0,us7000tymu,"149 km WSW of Tual, Indonesia",reviewed,2026-11-16 21:11:20.488000+00:00
+-15.0306,-76.0259,10.0,5.4,mww,64,139.0,us7000tykh,"95 km WSW of Changuillo, Peru",reviewed,2026-11-16 16:16:45.265000+00:00
+4.7842,125.4267,10.0,5.0,mb,51,104.0,us7000tyil,"68 km S of Sarangani, Philippines",reviewed,2026-11-16 07:14:14.483000+00:00
+37.3664,136.7444,273.644,5.4,mww,152,66.0,us7000tyhr,"20 km NW of Anamizu, Japan",reviewed,2026-11-16 04:24:11.718000+00:00
+-5.9449,128.7523,305.989,5.0,mb,90,41.0,us7000tyg6,"256 km SSE of Ambon, Indonesia",reviewed,2026-11-15 20:51:56.298000+00:00
+36.0947,70.9503,100.728,5.0,mww,96,55.0,us7000tyfh,"74 km N of Pārūn, Afghanistan",reviewed,2026-11-15 17:48:36.959000+00:00
+1.7527,122.1345,487.384,5.1,mb,97,65.0,us7000tyf4,"169 km NW of Gorontalo, Indonesia",reviewed,2026-11-15 15:41:14.978000+00:00
+9.7595,126.2,9.971,5.5,mb,71,58.0,us7000tyek,"9 km E of Union, Philippines",reviewed,2026-11-15 13:41:35.701000+00:00
+-19.5554,-177.8215,469.881,5.5,mww,83,36.0,us7000tyca,Fiji region,reviewed,2026-11-15 05:15:02.697000+00:00
+30.122,-42.6346,10.0,5.5,mww,77,65.0,us7000ty84,northern Mid-Atlantic Ridge,reviewed,2026-11-14 09:26:13.073000+00:00
+9.7032,147.3631,10.0,5.2,mb,92,64.0,us7000ty7d,"State of Yap, Federated States of Micronesia",reviewed,2026-11-14 06:52:26.706000+00:00
+3.304,92.8261,10.0,5.2,mb,47,59.0,us7000ty6n,off the west coast of northern Sumatra,reviewed,2026-11-14 02:59:29.180000+00:00
+-1.5038,149.92,10.0,5.1,mb,48,97.0,us7000ty56,"153 km NW of Kavieng, Papua New Guinea",reviewed,2026-11-13 23:30:38.320000+00:00
+-58.962,-25.7253,63.81,5.1,mb,70,70.0,us7000ty3q,South Sandwich Islands region,reviewed,2026-11-13 19:04:07.703000+00:00
+-14.9934,-75.8807,10.0,5.8,mww,65,133.0,us7000ty1a,"79 km WSW of Changuillo, Peru",reviewed,2026-11-13 16:43:02.131000+00:00
+42.1734,83.6657,10.0,5.2,mb,88,79.0,us7000ty14,"79 km NE of Kuqa, China",reviewed,2026-11-13 16:17:51.680000+00:00
+-36.4434,-97.9785,10.0,5.2,mww,44,112.0,us7000ty0s,West Chile Rise,reviewed,2026-11-13 14:12:47.843000+00:00
+-6.9392,22.68,10.0,5.0,mb,57,72.0,us7000txxl,"85 km W of Mwene-Ditu, Democratic Republic of the Congo",reviewed,2026-11-13 01:12:46.186000+00:00
+34.6967,24.8798,43.358,5.1,mb,94,63.0,us7000txx9,"39 km S of Moíres, Greece",reviewed,2026-11-13 00:05:04.104000+00:00
+-1.5882,149.8877,10.0,5.8,mww,83,62.0,us7000txwp,"148 km NW of Kavieng, Papua New Guinea",reviewed,2026-11-12 22:04:06.729000+00:00
+-51.4273,139.5909,10.0,5.1,mww,28,130.0,us7000txw9,western Indian-Antarctic Ridge,reviewed,2026-11-12 21:09:14.685000+00:00
+-59.0326,-26.0288,121.557,5.4,mb,67,69.0,us7000txqr,South Sandwich Islands region,reviewed,2026-11-12 03:45:56.644000+00:00
+-6.3292,154.7513,74.384,5.1,mww,196,21.0,us7000txm8,"81 km W of Panguna, Papua New Guinea",reviewed,2026-11-11 17:38:24.225000+00:00
+-56.0247,-27.7366,104.66,5.1,mb,29,102.0,us7000txjg,South Sandwich Islands region,reviewed,2026-11-11 15:39:25.949000+00:00
+-22.5427,-69.1693,91.309,5.1,mb,77,65.0,us7000txis,"27 km WSW of Calama, Chile",reviewed,2026-11-11 11:36:51.281000+00:00
+-7.9445,130.2513,14.704,5.1,mb,47,88.0,us7000txir,"Pulau Pulau Tanimbar, Indonesia",reviewed,2026-11-11 11:32:24.685000+00:00
+-62.4284,155.0206,10.0,5.1,mww,20,136.0,us7000txhi,Balleny Islands region,reviewed,2026-11-11 06:21:45.383000+00:00
+44.3915,149.4063,30.338,5.0,mww,60,135.0,us7000txgv,"152 km SE of Kuril’sk, Russia",reviewed,2026-11-11 05:26:28.222000+00:00
+-8.7206,148.0429,124.245,5.2,mww,76,47.0,us7000txc0,"21 km WNW of Popondetta, Papua New Guinea",reviewed,2026-11-10 17:36:49.391000+00:00
+-20.7528,68.4755,10.0,5.2,mww,104,40.0,us7000txc3,Mid-Indian Ridge,reviewed,2026-11-10 17:36:28.861000+00:00
+-0.9034,128.701,10.0,5.1,mww,134,33.0,us7000txbi,"139 km ESE of Labuha, Indonesia",reviewed,2026-11-10 15:51:35.658000+00:00
+13.5622,-90.8534,59.652,5.5,mww,275,48.0,us7000txb8,"40 km S of Puerto San José, Guatemala",reviewed,2026-11-10 14:54:19.977000+00:00
+-0.4928,132.859,35.0,5.0,mb,41,45.0,us7000tx9z,"58 km NE of Fef, Indonesia",reviewed,2026-11-10 08:34:07.131000+00:00
+-10.7818,165.6239,10.0,5.2,mww,46,49.0,us7000tx8s,"19 km WSW of Lata, Solomon Islands",reviewed,2026-11-10 03:37:46.152000+00:00
+-7.8742,130.2935,10.0,5.4,mb,66,49.0,us7000tx8d,"Pulau Pulau Tanimbar, Indonesia",reviewed,2026-11-10 01:53:24.195000+00:00
+-24.5461,-177.4424,168.416,5.0,mww,69,122.0,us7000tx7v,south of the Fiji Islands,reviewed,2026-11-09 23:45:26.019000+00:00
+-4.9495,-75.0002,11.49,5.3,mb,66,90.0,us7000tx38,"80 km ENE of Lagunas, Peru",reviewed,2026-11-09 10:23:53.528000+00:00
+-3.0627,130.3905,10.0,5.4,mww,79,57.0,us7000tx32,"160 km E of Masohi, Indonesia",reviewed,2026-11-09 09:48:27.794000+00:00
+36.2471,141.8299,24.173,5.7,mww,39,57.0,us7000tx1f,"106 km ENE of Hasaki, Japan",reviewed,2026-11-09 04:52:51.519000+00:00
+-10.8669,165.5616,17.0,6.4,mww,129,29.0,us7000tx16,"30 km WSW of Lata, Solomon Islands",reviewed,2026-11-09 03:34:59.466000+00:00
+-23.6408,179.2667,557.751,5.2,mb,122,40.0,us7000tx0f,south of the Fiji Islands,reviewed,2026-11-09 00:47:00.794000+00:00
+-30.028,-177.5179,35.0,5.6,mb,30,135.0,us7000tyzy,"Kermadec Islands, New Zealand",reviewed,2026-11-09 00:45:37.275000+00:00
+-15.6837,-172.9847,10.0,5.1,mb,32,101.0,us7000twus,"91 km ENE of Hihifo, Tonga",reviewed,2026-11-07 23:27:09.444000+00:00
+7.4618,-36.8221,10.0,5.8,mww,146,86.0,us7000twun,central Mid-Atlantic Ridge,reviewed,2026-11-07 23:17:05.477000+00:00
+34.8997,137.6091,39.53,5.5,mww,256,31.0,us7000twt0,"9 km E of Shinshiro, Japan",reviewed,2026-11-07 16:04:35.556000+00:00
+36.2184,141.4515,28.0,5.5,mww,99,97.0,us7000twrq,"77 km NE of Hasaki, Japan",reviewed,2026-11-07 11:07:42.734000+00:00
+34.9677,142.1175,29.0,6.1,mww,134,32.0,us7000twg9,"144 km SE of Hasaki, Japan",reviewed,2026-11-06 10:39:27.869000+00:00
+-21.1407,-178.6552,535.0,6.1,mww,160,33.0,us7000tw8r,Fiji region,reviewed,2026-11-05 17:21:45.397000+00:00
+35.6054,78.0343,85.287,5.0,mb,88,57.0,us7000tw8p,"135 km ENE of Thang, India",reviewed,2026-11-05 16:56:26.175000+00:00
+-3.4641,32.149,10.0,5.1,mb,46,62.0,us7000tw76,"19 km NNW of Masumbwe, Tanzania",reviewed,2026-11-05 09:22:32.714000+00:00
+4.3895,127.0325,49.074,5.0,mb,33,111.0,us7000tvwj,"207 km ESE of Sarangani, Philippines",reviewed,2026-11-04 07:40:12.288000+00:00
+39.3453,73.3772,10.0,5.2,mww,98,34.0,us7000tvtj,"98 km ESE of Kyzyl-Eshme, Kyrgyzstan",reviewed,2026-11-03 21:34:08.472000+00:00
+-35.6679,78.2931,10.0,5.2,mb,113,36.0,us7000tvs3,Mid-Indian Ridge,reviewed,2026-11-03 18:21:12.440000+00:00
+24.1773,141.6688,129.171,5.2,mww,203,16.0,us7000tvie,"Volcano Islands, Japan region",reviewed,2026-11-03 16:48:12.006000+00:00
+-58.7979,-26.2903,133.113,5.0,mb,95,45.0,us7000tv5i,South Sandwich Islands region,reviewed,2026-11-03 13:34:04.565000+00:00
+3.7386,-75.7198,10.0,5.4,mww,79,108.0,us7000tv4i,"24 km NNW of Rioblanco, Colombia",reviewed,2026-11-03 09:13:14.972000+00:00
+34.4088,26.4401,36.316,5.1,mww,91,48.0,us7000tuxy,"89 km S of Palekastro, Greece",reviewed,2026-11-02 16:49:16.419000+00:00
+-10.135,-78.5445,55.388,5.1,mb,63,71.0,us7000tuxg,"43 km W of Huarmey, Peru",reviewed,2026-11-02 15:28:13.110000+00:00
+1.392,124.6476,196.646,5.1,mb,77,59.0,us7000tuuy,"19 km WNW of Tomohon, Indonesia",reviewed,2026-11-02 08:13:14.014000+00:00
+-31.2558,-177.7768,10.0,5.1,mb,27,181.0,us7000tut4,Kermadec Islands region,reviewed,2026-11-02 01:18:16.433000+00:00
+-6.9162,129.957,86.673,5.1,mb,94,46.0,us7000tusv,Banda Sea,reviewed,2026-11-02 00:53:09.737000+00:00
+-23.8735,69.5217,10.0,5.0,mb,74,69.0,us7000tuqx,Mid-Indian Ridge,reviewed,2026-11-01 18:34:39.200000+00:00
+-56.2566,-27.1985,108.234,5.1,mb,63,67.0,us7000tuqk,South Sandwich Islands region,reviewed,2026-11-01 17:11:56.053000+00:00
+-14.1749,165.8514,10.0,5.1,mb,41,112.0,us7000txcq,"162 km NW of Port-Olry, Vanuatu",reviewed,2026-11-01 11:50:41.218000+00:00
+-14.1881,165.8237,12.0,6.0,mww,84,67.0,us7000tupl,"164 km NW of Port-Olry, Vanuatu",reviewed,2026-11-01 11:47:04.007000+00:00
+-13.8856,165.6138,10.0,5.1,mb,35,119.0,us7000tund,"202 km NW of Port-Olry, Vanuatu",reviewed,2026-11-01 07:00:54.231000+00:00
+-13.8538,165.6971,10.0,5.4,mww,65,112.0,us7000tun8,"198 km NW of Port-Olry, Vanuatu",reviewed,2026-11-01 06:26:41.928000+00:00
+-13.8581,165.5984,10.0,5.1,mb,72,60.0,us7000tuky,"205 km NW of Port-Olry, Vanuatu",reviewed,2026-10-31 22:42:39.878000+00:00
+33.7792,137.0372,348.0,6.0,mww,159,22.0,us7000tuku,"64 km SSE of Shima, Japan",reviewed,2026-10-31 22:15:02.653000+00:00
+28.1564,51.5821,10.0,5.1,mb,96,52.0,us7000tukm,"115 km SE of Bushehr, Iran",reviewed,2026-10-31 21:20:39.450000+00:00
+7.506,-80.3268,10.0,5.2,mww,203,30.0,us7000tujf,"2 km SSW of Nuario, Panama",reviewed,2026-10-31 15:50:18.484000+00:00
+-13.8985,165.606,10.0,5.0,mww,49,111.0,us7000tuif,"202 km NW of Port-Olry, Vanuatu",reviewed,2026-10-31 11:31:12.432000+00:00
+-62.4457,155.2618,10.0,5.1,mb,33,107.0,us7000tu7j,Balleny Islands region,reviewed,2026-10-30 10:12:28.219000+00:00
+-5.8137,148.3151,116.297,5.1,mb,38,84.0,us7000tu5q,"97 km NNE of Finschhafen, Papua New Guinea",reviewed,2026-10-30 03:04:17.406000+00:00
+-15.1666,167.4203,121.0,6.2,mww,146,32.0,us7000tu4f,"39 km ESE of Port-Olry, Vanuatu",reviewed,2026-10-29 21:46:43.108000+00:00
+-4.4622,132.5656,10.0,5.0,mb,62,30.0,us7000tu3u,"130 km N of Tual, Indonesia",reviewed,2026-10-29 20:32:11.498000+00:00
+53.5747,-162.9551,17.865,5.0,mww,143,161.0,us7000tu3j,"145 km SSE of False Pass, Alaska",reviewed,2026-10-29 20:14:32.733000+00:00
+13.3213,91.6285,10.0,5.2,mb,90,43.0,us7000tty7,"214 km NNW of Bamboo Flat, India",reviewed,2026-10-29 08:49:42.262000+00:00
+-36.4649,-98.0105,10.0,6.4,mww,81,32.0,us7000ttxz,southeast of Easter Island,reviewed,2026-10-29 07:49:50.096000+00:00
+8.4379,127.3621,10.0,5.4,mww,99,56.0,us7000ttxn,"106 km ENE of Barcelona, Philippines",reviewed,2026-10-29 07:31:30.384000+00:00
+-61.2539,161.3619,10.0,5.1,mb,37,131.0,us7000ttx8,Balleny Islands region,reviewed,2026-10-29 05:33:36.298000+00:00
+-60.278,-27.8685,8.388,5.4,mww,54,81.0,us7000ttx0,South Sandwich Islands region,reviewed,2026-10-29 05:06:48.057000+00:00
+-5.6991,141.9018,10.0,5.7,mb,54,46.0,us7000ttw5,"82 km NE of Kiunga, Papua New Guinea",reviewed,2026-10-29 03:26:42.275000+00:00
+8.3638,127.4204,10.0,5.8,mww,145,26.0,us7000ttw3,"110 km ENE of Barcelona, Philippines",reviewed,2026-10-29 03:19:05.288000+00:00
+8.3695,127.4427,10.0,5.4,mb,60,96.0,us7000ttw2,"113 km ENE of Barcelona, Philippines",reviewed,2026-10-29 03:17:54.507000+00:00
+-15.1067,168.1757,10.0,5.4,mww,69,102.0,us7000ttvf,"118 km ENE of Luganville, Vanuatu",reviewed,2026-10-29 00:08:20.270000+00:00
+-6.3599,130.4138,142.0,5.7,mww,128,12.0,us7000ttua,"271 km WSW of Tual, Indonesia",reviewed,2026-10-28 22:06:45.772000+00:00
+2.4737,126.7413,35.0,5.3,mb,155,21.0,us7000tttl,"163 km WNW of Tobelo, Indonesia",reviewed,2026-10-28 19:56:47.972000+00:00
+58.0876,-32.1161,10.0,5.2,mww,127,50.0,us7000ttth,Reykjanes Ridge,reviewed,2026-10-28 19:45:32.890000+00:00
+35.6777,140.6098,43.059,5.5,mww,169,32.0,us7000ttpe,"5 km SW of Asahi, Japan",reviewed,2026-10-28 15:07:52.318000+00:00
+58.2619,-32.1579,10.0,5.0,mb,168,49.0,us7000ttnz,Reykjanes Ridge,reviewed,2026-10-28 12:47:08.722000+00:00
+58.3131,-32.3069,10.0,5.0,mb,86,39.0,us7000ttnk,Reykjanes Ridge,reviewed,2026-10-28 11:56:17.152000+00:00
+58.0843,-32.1673,10.0,5.5,mww,260,18.0,us7000ttnc,Reykjanes Ridge,reviewed,2026-10-28 11:37:49.920000+00:00
+51.3453,159.6224,10.0,5.0,mb,59,121.0,us7000ttmb,"195 km SSE of Vilyuchinsk, Russia",reviewed,2026-10-28 06:12:48.111000+00:00
+-13.7499,165.6634,10.0,5.0,mb,37,124.0,us7000ttm2,"204 km W of Sola, Vanuatu",reviewed,2026-10-28 04:31:03.797000+00:00
+-14.0653,165.7269,10.0,5.6,mww,98,57.0,us7000ttlt,"180 km NW of Port-Olry, Vanuatu",reviewed,2026-10-28 02:59:47.908000+00:00
+-13.8296,165.5942,10.0,6.0,mww,107,55.0,us7000ttlm,"208 km NW of Port-Olry, Vanuatu",reviewed,2026-10-28 02:21:44.755000+00:00
+-13.934,165.4177,10.0,5.1,mb,41,107.0,us7000ttlk,"216 km NW of Port-Olry, Vanuatu",reviewed,2026-10-28 02:17:16.627000+00:00
+-13.8601,165.4489,10.0,5.5,mww,61,68.0,us7000ttld,"218 km NW of Port-Olry, Vanuatu",reviewed,2026-10-28 01:39:10.604000+00:00
+5.6662,125.288,67.176,5.1,mb,69,93.0,us7000ttlc,"3 km SSE of Pangyan, Philippines",reviewed,2026-10-28 01:11:56.955000+00:00
+5.7035,125.3993,57.448,5.1,mww,100,55.0,us7000ttkk,"8 km WNW of Sugal, Philippines",reviewed,2026-10-27 23:43:51.477000+00:00
+12.7576,142.97,94.59,5.4,mww,125,20.0,us7000ttke,"192 km WSW of Merizo Village, Guam",reviewed,2026-10-27 23:14:16.849000+00:00
+32.4692,93.9084,10.0,5.4,mb,137,38.0,us7000ttis,"206 km ENE of Nagqu, China",reviewed,2026-10-27 18:57:52.912000+00:00
+7.7091,-81.5828,10.0,5.1,mww,170,60.0,us7000ttgm,"27 km W of Río Grande, Panama",reviewed,2026-10-27 15:26:03.117000+00:00
+-9.0955,110.3354,10.0,5.3,mww,152,27.0,us7000ttgf,"126 km S of Pundong, Indonesia",reviewed,2026-10-27 14:44:01.064000+00:00
+-13.9257,165.6348,10.0,5.2,mb,107,31.0,us7000ttfk,"198 km NW of Port-Olry, Vanuatu",reviewed,2026-10-27 10:50:35.195000+00:00
+-13.9928,165.8166,10.0,5.0,mb,49,112.0,us7000ttfj,"178 km NW of Port-Olry, Vanuatu",reviewed,2026-10-27 10:06:31.822000+00:00
+-13.8493,165.5806,10.0,5.1,mb,86,54.0,us7000ttfe,"208 km NW of Port-Olry, Vanuatu",reviewed,2026-10-27 09:20:54.633000+00:00
+-15.2566,-173.4394,10.0,5.0,mb,74,123.0,us7000ttfc,"86 km NNE of Hihifo, Tonga",reviewed,2026-10-27 09:07:45.037000+00:00
+-13.9356,165.6113,11.0,5.8,mww,88,44.0,us7000ttfb,"199 km NW of Port-Olry, Vanuatu",reviewed,2026-10-27 08:55:23.294000+00:00
+-13.8617,165.583,10.0,5.2,mww,49,104.0,us6000u4zb,"206 km NW of Port-Olry, Vanuatu",reviewed,2026-10-26 12:13:30.646000+00:00
+-13.824,165.4443,10.0,5.0,mww,46,110.0,us6000u4z6,"221 km NW of Port-Olry, Vanuatu",reviewed,2026-10-26 11:17:54.421000+00:00
+-18.2557,-178.0144,641.983,5.5,mww,90,38.0,us6000u4yr,"283 km E of Levuka, Fiji",reviewed,2026-10-26 10:13:01.285000+00:00
+-8.4403,121.5975,10.0,5.0,mb,59,93.0,us6000u4y1,"45 km N of Ende, Indonesia",reviewed,2026-10-26 04:53:40.521000+00:00
+-13.8979,165.5797,10.0,5.0,mb,33,61.0,us6000u4xa,"204 km NW of Port-Olry, Vanuatu",reviewed,2026-10-26 01:22:21.243000+00:00
+27.8649,139.6832,484.121,5.3,mww,128,37.0,us6000u4we,"Bonin Islands, Japan region",reviewed,2026-10-25 22:14:16.041000+00:00
+36.2899,71.1332,118.444,5.2,mww,129,18.0,us6000u4va,"56 km SW of Ashkāsham, Afghanistan",reviewed,2026-10-25 17:44:24.344000+00:00
+32.4675,94.0105,7.0,5.9,mww,117,35.0,us6000u4ty,"214 km ENE of Nagqu, China",reviewed,2026-10-25 11:25:57.039000+00:00
+32.3733,93.863,10.0,5.0,mb,70,71.0,us6000u4tx,"197 km ENE of Nagqu, China",reviewed,2026-10-25 11:24:13.959000+00:00
+-4.3452,143.0291,67.188,5.4,mww,79,40.0,us6000u4tq,"27 km ESE of Ambunti, Papua New Guinea",reviewed,2026-10-25 10:30:27.151000+00:00
+-13.9038,165.5871,10.0,5.4,mww,61,111.0,us6000u4tc,"203 km NW of Port-Olry, Vanuatu",reviewed,2026-10-25 08:40:59.900000+00:00
+-6.1894,147.1973,81.234,5.1,mb,55,42.0,us6000u4s5,"63 km NNE of Lae, Papua New Guinea",reviewed,2026-10-25 03:29:10.489000+00:00
+27.6622,139.6534,492.421,5.0,mb,84,68.0,us6000u4rr,"Bonin Islands, Japan region",reviewed,2026-10-25 02:36:32.398000+00:00
+-14.9726,167.2727,116.0,6.1,mww,117,32.0,us6000u4rf,"22 km ENE of Port-Olry, Vanuatu",reviewed,2026-10-25 02:24:00.630000+00:00
+27.7325,139.8079,472.952,6.0,mb,80,61.0,us7000tw0y,"Bonin Islands, Japan region",reviewed,2026-10-25 02:09:44.027000+00:00
+27.8093,139.7102,475.0,6.5,mww,158,24.0,us6000u4r9,"Bonin Islands, Japan region",reviewed,2026-10-25 02:09:22.321000+00:00
+-14.4563,165.7382,10.0,5.1,mww,29,187.0,us6000u4r7,"157 km WNW of Port-Olry, Vanuatu",reviewed,2026-10-25 02:06:10.032000+00:00
+-14.3559,165.7409,10.0,5.1,mww,37,110.0,us6000u4r3,"162 km WNW of Port-Olry, Vanuatu",reviewed,2026-10-25 01:46:23.054000+00:00
+31.7892,131.8868,10.0,5.1,mww,88,94.0,us6000u4qq,"46 km ESE of Miyazaki, Japan",reviewed,2026-10-24 23:59:37.247000+00:00
+-13.8822,165.6721,10.0,5.0,mb,35,109.0,us6000u4qp,"198 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 23:44:58.084000+00:00
+-13.8318,165.3454,10.0,5.0,mb,52,108.0,us6000u4q8,"229 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 22:47:09.061000+00:00
+52.1169,159.1639,54.088,5.3,mb,132,91.0,us6000u4pa,"104 km SSE of Vilyuchinsk, Russia",reviewed,2026-10-24 20:35:02.864000+00:00
+-54.045,7.085,10.0,5.9,mww,179,37.0,us6000u4mn,Bouvet Island region,reviewed,2026-10-24 15:24:19.344000+00:00
+13.2533,51.5236,10.0,5.0,mb,55,96.0,us6000u4m6,"141 km NNW of Kilmia, Yemen",reviewed,2026-10-24 11:20:27.025000+00:00
+-13.8446,165.5598,10.0,5.1,mb,41,116.0,us6000u4m5,"210 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 11:14:00.464000+00:00
+-14.1749,165.7637,10.0,5.1,mb,51,99.0,us6000u4lr,"170 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 09:38:48.917000+00:00
+-14.0911,165.2295,10.0,5.0,mb,28,125.0,us6000u4lp,"224 km WNW of Port-Olry, Vanuatu",reviewed,2026-10-24 09:07:00.273000+00:00
+-13.9649,165.657,10.0,5.9,mww,76,64.0,us6000u4lm,"193 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 08:56:28.907000+00:00
+32.539,94.0081,10.0,5.3,mb,102,61.0,us6000u4lg,"218 km ENE of Nagqu, China",reviewed,2026-10-24 08:39:53.065000+00:00
+-13.7848,165.5876,10.0,5.1,mb,36,105.0,us6000u4lc,"212 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 08:28:02.064000+00:00
+-13.8865,165.4281,10.0,5.1,mb,44,104.0,us6000u4l9,"218 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 08:22:46.710000+00:00
+-14.6223,167.2962,195.305,5.5,mww,84,57.0,us6000u4kq,"52 km NNE of Port-Olry, Vanuatu",reviewed,2026-10-24 06:43:09.665000+00:00
+-14.1547,165.7322,10.0,5.3,mb,60,99.0,us6000u4kj,"174 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 06:04:16.340000+00:00
+-14.2074,166.005,10.0,5.1,mb,31,157.0,us7000tv6a,"147 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 05:26:14.750000+00:00
+-14.0765,165.7692,10.0,5.8,mb,95,63.0,us6000u4k6,"176 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 05:23:40.632000+00:00
+-13.6959,165.6755,10.0,5.2,mb,37,105.0,us6000u4jy,"203 km W of Sola, Vanuatu",reviewed,2026-10-24 04:19:38.543000+00:00
+-13.8244,165.6167,10.0,5.9,mb,92,63.0,us6000u4jw,"206 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 04:12:04.978000+00:00
+-13.9218,165.5748,10.0,5.7,mb,82,36.0,us6000u4ju,"203 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 04:05:36.679000+00:00
+-13.8861,165.6033,10.0,5.2,mb,40,122.0,us6000u4jl,"203 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 03:17:55.646000+00:00
+-14.1702,165.8652,10.0,5.1,mb,44,100.0,us7000tv64,"161 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 03:14:54.126000+00:00
+-14.2088,165.8232,10.0,5.1,mb,59,107.0,us6000u4ji,"163 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 03:08:45.141000+00:00
+-13.9377,165.6728,10.0,5.0,mb,47,106.0,us7000tv65,"194 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 03:05:45.926000+00:00
+-13.8279,165.6685,10.0,5.1,mb,44,131.0,us7000tv5z,"202 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 02:47:03.057000+00:00
+-14.1107,165.8938,10.0,6.1,mb,88,31.0,us6000u4jb,"163 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 02:35:57.344000+00:00
+-13.9369,165.5629,16.0,6.8,mww,131,21.0,us6000u4j2,"203 km NW of Port-Olry, Vanuatu",reviewed,2026-10-24 02:31:28.880000+00:00
+-13.9002,165.5628,10.0,5.1,mww,64,103.0,us6000u4h7,"206 km NW of Port-Olry, Vanuatu",reviewed,2026-10-23 22:05:11.235000+00:00
+23.7912,121.9786,10.0,5.0,mb,114,35.0,us6000u4gs,"43 km ESE of Hualien City, Taiwan",reviewed,2026-10-23 20:58:01.497000+00:00
+40.3463,142.6211,31.83,5.1,mb,81,92.0,us6000u4e2,"73 km ENE of Noda, Japan",reviewed,2026-10-23 16:07:50.626000+00:00
+38.768,14.3074,10.0,5.2,mww,111,35.0,us6000u4dc,"50 km WNW of Malfa, Italy",reviewed,2026-10-23 13:55:36.119000+00:00
+38.7172,14.1404,10.0,5.7,mww,325,22.0,us6000u4bk,"62 km WNW of Leni, Italy",reviewed,2026-10-23 10:19:16.576000+00:00
