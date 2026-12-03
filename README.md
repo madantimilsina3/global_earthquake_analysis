@@ -249,7 +249,7 @@ global_earthquake_analysis/
 ├── .gitignore
 ├── README.md
 │
-├── all_month.csv
+├
 ├── all_magnitude_cleaned_earthquake_data.csv
 ├── greater_than_5_magnitude_earthquake.csv
 │
@@ -331,14 +331,22 @@ This project could be extended by:
 
 ## Conclusion
 
-This project demonstrates how data science can transform thousands of raw scientific records into meaningful and understandable insights.
+This project demonstrates how data science can transform thousands of raw scientific records into meaningful and understandable insights.The analysis revealed that strong earthquakes were geographically concentrated, particularly around the western Pacific region. Earthquake activity also varied considerably over time, with a single geographical region contributing significantly to the highest daily global earthquake count. Although shallow earthquakes were more common, earthquake depth showed only a weak linear relationship with magnitude. The overall findings highlight the importance of looking beyond global statistics to understand regional patterns and examining earthquake characteristics independently rather than relying on a single measurement.
 
-The analysis revealed that strong earthquakes were geographically concentrated, particularly around the western Pacific region. Earthquake activity also varied considerably over time, with a single geographical region contributing significantly to the highest daily global earthquake count.
+---
 
-Although shallow earthquakes were more common, earthquake depth showed only a weak linear relationship with magnitude.
+## Individual Contributions
 
-The overall findings highlight the importance of looking beyond global statistics to understand regional patterns and examining earthquake characteristics independently rather than relying on a single measurement.
-
+This was an individual project, and I was responsible for all stages of the research and data analysis. My contributions included:
+- Formulating the research question and collecting earthquake data from the USGS.
+- Cleaning and validating the dataset, handling missing values, and selecting earthquakes of magnitude 5.0 or above.
+- Performing feature engineering to support geographical, temporal, magnitude, and depth analysis.
+- Conducting exploratory data analysis, descriptive statistics, correlation analysis, and outlier detection.
+- Developing static and interactive visualizations using Matplotlib, Seaborn, and Plotly.
+- Extending the analysis beyond the primary research question by examining magnitude measurement methods and earthquake review status.
+- Interpreting the results and identifying key findings, limitations, and opportunities for future research.
+- Preparing the final Jupyter Notebook, research report, and presentation.
+- Organizing, documenting, and publishing the complete project on GitHub using Git.
 ---
 
 ## References
